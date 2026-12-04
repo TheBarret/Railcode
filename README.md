@@ -1,7 +1,6 @@
 # Railcode (Prototype, rev 0.5)
 
 A spatial, 2D grid-based stack machine.  
-*(Originally designed for the [Symbiote kernel project](https://github.com/TheBarret/Symbiote-active) but fell out of favor)*  
 
 Railcode is a NOTATION, not an architecture. Rows are read top to bottom;  
 the glyph at the start of a row selects the tier, column position carries no meaning yet.  
